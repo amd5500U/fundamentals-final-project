@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shane | Football Legends</title>
+    <link rel="icon" type="image/jpeg" href="images/profile.jpg">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="site-header" id="home">
+        <div class="header-content">
+            <div class="brand">
+                <span class="brand-mark">FL</span>
+                <div>
+                    <h1>Football Legends</h1>
+                    <p>Celebrating the beautiful game</p>
+                </div>
+            </div>
+            <div class="owner">
+                <img src="images/profile.jpg" alt="Website owner's passport-style photo" class="owner-icon">
+                <span>Created by Shane</span>
+            </div>
+        </div>
+    </header>
+
+    <nav class="navbar" aria-label="Main navigation">
+        <a href="#home">Home</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#profiles">Profiles</a>
+        <a href="#biography">Biography</a>
+        <a href="#contact">Contact Us</a>
+    </nav>
+
+    <main>
+        <section class="hero">
+            <div class="hero-text">
+                <p class="eyebrow">A website about football</p>
+                <h2>The legends who inspire the world</h2>
+                <p>Explore memorable players, their achievements, and the stories behind their success.</p>
+                <a class="cta" href="#profiles">Explore Players</a>
+            </div>
+            <div class="hero-image">
+                <img src="https://images.unsplash.com/photo-1522778119026-d647f0596c20?auto=format&fit=crop&w=1000&q=85" alt="Football stadium">
+            </div>
+        </section>
+
+        <section class="section" id="gallery">
+            <div class="section-heading">
+                <p class="eyebrow">Moments in the game</p>
+                <h2>Gallery</h2>
+                <p>Football is filled with exciting moments, celebrations, and unforgettable matches.</p>
+            </div>
+            <div class="gallery-grid">
+                <img src="images/football-players.png" alt="Football players on the field">
+                <img src="images/football-match.png" alt="Football match action">
+                <img src="images/football-final.jpe" alt="Football match moment">
+            </div>
+        </section>
+
+        <section class="section profiles-section" id="profiles">
+            <div class="section-heading">
+                <p class="eyebrow">Player profiles</p>
+                <h2>Meet the players</h2>
+                <p>Three well known footballers who have made their mark on the sport.</p>
+            </div>
+            <div class="profile-grid">
+                <article class="profile-card">
+                    <img src="images/ronaldo.png" alt="Cristiano Ronaldo">
+                    <div class="card-content">
+                        <h3>Cristiano Ronaldo</h3>
+                        <p class="player-role">Forward · Portugal</p>
+                        <p>Known for his goal scoring, athleticism, dedication, and long career at the highest level.</p>
+                    </div>
+                </article>
+                <article class="profile-card">
+                    <img src="images/messi.png" alt="Lionel Messi">
+                    <div class="card-content">
+                        <h3>Lionel Messi</h3>
+                        <p class="player-role">Forward · Argentina</p>
+                        <p>Recognized for his creativity, close control, playmaking, and achievements in international football.</p>
+                    </div>
+                </article>
+                <article class="profile-card">
+                    <img src="images/neymar.jpg" alt="Neymar Jr.">
+                    <div class="card-content">
+                        <h3>Neymar Jr.</h3>
+                        <p class="player-role">Forward · Brazil</p>
+                        <p>Celebrated for his flair, dribbling, skill, and creativity in attacking play.</p>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section class="section biography" id="biography">
+            <div class="bio-image">
+                <img src="images/messi-biography.png" alt="Lionel Messi holding a football">
+            </div>
+            <div class="bio-content">
+                <p class="eyebrow">Featured biography</p>
+                <h2>Lionel Messi</h2>
+                <p>Lionel Andres Messi is an Argentine football player widely recognized for his exceptional skill, creativity, vision, and goal scoring. He was born on June 24, 1987, in Rosario, Argentina.</p>
+                <p>Messi developed through Barcelona's academy and became a record setting player at the highest level of club and international football. He is known for his close control, playmaking, and ability to score from many positions.</p>
+                <p>His career reflects the importance of talent, persistence, teamwork, and dedication, culminating in major club achievements and the 2022 FIFA World Cup with Argentina.</p>
+            </div>
+        </section>
+
+        <aside class="advertisement">
+            <p class="eyebrow">Advertisement</p>
+            <h2>Fuel your passion for football!</h2>
+            <p>Stay active, practice your skills, and enjoy the game.</p>
+        </aside>
+
+        <section class="section contact-section" id="contact">
+            <div class="section-heading">
+                <p class="eyebrow">Get in touch</p>
+                <h2>Contact Us</h2>
+                <p>Send a message or share your thoughts about the website.</p>
+            </div>
+            <form class="contact-form" action="#" method="post">
+                <label for="name">Your Name</label>
+                <input type="text" id="name" name="name" placeholder="Enter your name" required>
+
+                <label for="email">Email Address</label>
+                <input type="email" id="email" name="email" placeholder="Enter your email" required>
+
+                <label for="topic">Subject</label>
+                <input type="text" id="topic" name="topic" placeholder="What is your message about?">
+
+                <label for="message">Message</label>
+                <textarea id="message" name="message" rows="5" placeholder="Write your message here..." required></textarea>
+
+                <button type="submit">Send Message</button>
+            </form>
+            <p class="form-note">This sample form is for demonstration. It will need a form service or server to send messages.</p>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Shane | Fundamentals of Computing Final Project</p>
+        <a href="#home">Back to top ↑</a>
+    </footer>
+</body>
+</html>
