@@ -1,1 +1,1 @@
-Place your passport-style photo here and name it profile.jpg. The website references images/profile.jpg for the icon.\n
+
